@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Little Universe of Shivam ♡</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connect JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- FLOATING DECORATIONS -->
+
+    <div class="floating-sticker sticker-one">🌷</div>
+    <div class="floating-sticker sticker-two">🧸</div>
+    <div class="floating-sticker sticker-three">🦋</div>
+    <div class="floating-sticker sticker-four">✨</div>
+    <div class="floating-sticker sticker-five">💗</div>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+
+        <a href="#home" class="logo">Our Little Universe ♡</a>
+
+    </nav>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">A tiny corner of the internet...</p>
+
+            <h1>Dear, Shivam! <span>♡</span></h1>
+
+            <h2>Welcome to your little universe.</h2>
+
+            <p class="hero-description">
+                A place filled with memories, little things,
+                unsaid words and everything that deserves a smile.
+            </p>
+
+            <div class="hero-emojis">
+                🌷 &nbsp; 🧸 &nbsp; 🦋 &nbsp; 💗
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMORIES SECTION -->
+
+    <section class="memories-section" id="memories">
+
+        <p class="eyebrow">A collection of little moments</p>
+
+        <h2 class="section-title">Our Little Memories 📸</h2>
+
+        <p class="section-description">
+            Some moments are too precious to be forgotten.
+        </p>
+
+        <div class="photo-gallery">
+
+            <div class="photo-card">
+                <img src="D:\My Universe\images\akshar.jpeg" alt="Memory one">
+                <p>Akshar Akshar Tuzech Aahe 🙈🌷</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="D:\My Universe\images\special.jpeg" alt="Memory two">
+                <p> Aap Hai toh Zindagi Hai 😭🧸</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="D:\My Universe\images\my phool.jpeg" alt="Memory three">
+                <p>It's Our White Coincidence 😍💗</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="D:\My Universe\images\zindagi.jpeg" alt="Memory four">
+                <p>Ab Aapka Hii Sunna Hai - Silly Us 🥰😂</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="D:\My Universe\images\masti.jpeg" alt="Memory five">
+                <p>Us being us - Online Masti 😉🦋</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="D:\My Universe\images\bed.jpeg" alt="Memory six">
+                <p>Awww...That Day 🙈😭 ✨</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="D:\My Universe\images\og.jpeg" alt="Memory seven">
+                <p>A Very Special Day of My Life 🌸</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="D:\My Universe\images\coincidence.jpeg" alt="Memory eight">
+                <p>First Chai Together & Aur Kuch Hua Tha..IYKYK 🤗💌</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="D:\My Universe\images\lakshmiji.jpeg" alt="Memory nine">
+                <p>Diwali Shopping ♡</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHOTO VIEWER -->
+
+    <div class="photo-viewer" id="photoViewer">
+
+        <button class="photo-close" id="closePhotoBtn"
+            aria-label="Close photograph">&times;</button>
+
+        <img id="expandedPhoto" src="" alt="Expanded memory">
+
+    </div>
+
+
+    <!-- LETTER INTRODUCTION -->
+
+    <section class="letter-section" id="letter-section">
+
+        <p class="eyebrow">A few words from me</p>
+
+        <h2 class="section-title">Something I Wrote For You 💌</h2>
+
+        <p class="section-description">
+            Some things deserve their own little page.
+        </p>
+
+        <div class="letter-card">
+
+            <div class="letter-icon">💌</div>
+
+            <h3>A letter for You</h3>
+
+            <p>
+                A few paragraphs, a thousand thoughts
+                and things I wanted you to know.
+            </p>
+
+            <button class="primary-btn" id="openLetterBtn" type="button">
+                Open Your Letter ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FULL LETTER OVERLAY -->
+
+    <div class="letter-overlay" id="letterOverlay"
+        role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+
+        <div class="letter-page">
+
+            <button class="letter-close" id="closeLetterBtn"
+                type="button" aria-label="Close letter">
+                &times;
+            </button>
+
+            <div class="letter-decoration">🌷 ✨ 💗</div>
+
+            <p class="letter-label">A little letter from me to you</p>
+
+            <h2 id="letterTitle">Dear Shivam,</h2>
+
+            <!-- EDIT YOUR LONG LETTER HERE -->
+
+            <div class="long-letter">
+
+                <div class="long-letter">
+
+            <p>
+            I don't think I tell you enough how much I notice the little things you do. I notice your efforts, even the ones you probably think go unnoticed. I notice how you try to make things better, how you put thought into us, how you keep trying even when things aren't exactly easy, and how you show your care in ways that sometimes words cannot explain. I appreciate the patience you have shown me, the time you give me, the conversations we share, and even those little actions that might seem ordinary to you but mean so much to me. I know that being there for someone isn't always easy, especially when distance is involved, but you still make efforts to make me feel included in your world. And I want you to know that none of it is invisible to me. I see you, I appreciate you, and I am genuinely grateful for the person you are and the effort you put into everything that matters to you.
+            </p>
+
+            <p>
+            One thing I absolutely admire about you is the way you keep working on yourself. The way you take your career seriously, care about your health, think about your future and try to improve different parts of your life inspires me more than you probably realise. I love that you have ambitions, that you have things you want to achieve, and that you don't just talk about becoming better but actually put effort into it. I know you have your own responsibilities, your own difficult days, your own thoughts and your own battles to deal with. And still, you make space for me in your life. I don't want you to ever feel that your efforts are taken for granted. I am proud of your growth, proud of your determination, and proud of the person you are becoming. I hope you never stop believing in yourself, even on days when progress feels slow. You deserve to see all the beautiful results of the hard work you put in.
+            </p>
+
+            <p>
+            And then there's us. Our very own tiny little universe, made up of random conversations, silly jokes, unexpected laughs, little arguments, endless teasing, meaningful discussions, and moments that probably wouldn't make sense to anyone else. Somehow, all these ordinary little things have become such special parts of my days. I love how we can go from discussing something serious to talking absolute nonsense within minutes. I love our little ways of understanding each other, the things we remember, the jokes that only we find funny, and the comfort of knowing that there's someone with whom I can share even the most random thought. Our mini world isn't perfect, and honestly, I don't want to pretend that it is. It has its misunderstandings and difficult moments too. But it also has so many little pieces of happiness that I wouldn't trade for anything. I hope we keep creating memories, learning each other better, growing individually and together, and making this little world a place where both of us feel heard, valued and understood.
+            </p>
+
+            <p>
+            I also want to say something about the times when I haven't handled things properly. I know I make mistakes. Sometimes I react without thinking enough, sometimes I struggle to express what I actually mean, and sometimes my actions or words might make you feel hurt even when that isn't what I intended. But I understand that intentions don't automatically erase the impact of our actions. If I have hurt you, disappointed you, or made you feel that your efforts don't matter, I am genuinely sorry. You deserved better communication from me in those moments. I don't want to give you an apology that is just a collection of pretty words; I want to understand where I went wrong and work on it. I want to become better at listening, communicating, understanding your side and taking responsibility instead of letting a small misunderstanding become something bigger. I can't promise that I'll never make a mistake again, but I can promise to take my mistakes seriously and make a real effort to learn from them.
+            </p>
+
+            <p>
+            And please remember that you don't always have to be the strong, sorted, understanding or perfectly patient person. You are allowed to have difficult days too. You are allowed to be tired, frustrated, quiet or confused. I don't want our connection to be a place where either of us feels pressured to pretend everything is okay. I want us to be able to talk honestly, even when the conversation is uncomfortable. I want to understand what makes you happy, what bothers you, what you need from me and what I can do differently. I want to appreciate not only the happy version of our days but also the effort it takes to work through the difficult ones. Because to me, the little things matter, but so does the way we handle the not-so-little things.
+            </p>
+
+            <p>
+            So here's a little reminder, just in case you forget: your efforts matter. Your time matters. Your thoughts matter. Your dreams matter. And the little things you do are appreciated more than I manage to express sometimes. Thank you for being part of my days, for sharing your thoughts with me, for making space for our little universe and for all the moments that have become memories. I hope this website makes you smile a little, reminds you of the good things we've created and tells you what I sometimes fail to put into words. This is just a small collection of feelings, appreciation, apologies and memories — a tiny digital version of our little world.
+            </p>
+
+            <p>
+            <strong>With lots of appreciation, 
+                I LOVE YOU SO MUCH </strong><br>
+            <strong>YOURS FUDUK FUDUK ❤️</strong>
+            </p>
+
+        </div>
+        </div>
+
+            <div class="letter-footer">
+                Made with thought, care and a little magic ✨
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- APOLOGY SECTION -->
+
+    <section class="apology-section" id="apology">
+
+        <p class="eyebrow">Something I want you to know</p>
+
+        <h2 class="section-title">A Small Note For You 🥺</h2>
+
+        <div class="apology-card">
+
+            <h2>A Little Apology From Me... 🥺</h2>
+
+        <p>I'm Really Very Sorry,
+        I know that sometimes I don't handle situations the way I should. I might say something without thinking it through, misunderstand what you're trying to tell me, react emotionally or fail to communicate what is actually going on in my mind. And I understand that even if I don't mean to hurt you, my words and actions can still affect you. I am sorry for the moments when I have made things harder instead of trying to understand you, when I haven't given your feelings the attention they deserved, or when I have made you feel that your efforts aren't being valued. You shouldn't have to keep explaining the same thing just to feel heard. I want to become more thoughtful about how I communicate with you, especially when we're upset or when something goes wrong.
+        </p>
+
+        <p>
+         I also know that an apology is not supposed to magically fix everything. You don't have to be completely okay just because I've said sorry. If something hurt you, I want to give you the space to express it without making you feel guilty for being upset. I want my actions to support my words, not just for today but in the little situations that come after this too. I don't expect us to never disagree; we're two different people with our own thoughts, feelings and ways of seeing things. But I do want us to learn how to disagree without making each other feel unimportant. I want to be someone who makes an effort to understand, not someone who only wants to be understood. So, genuinely, I'm sorry for my part in what happened. I value you, I value your feelings, and I value the little world we've built.
+        </p>
+
+        <p>
+            <strong>I'M REALLY VERY SORRY, PLZ FORGIVE ME.. 
+                I LOVE YOU SO MUCH </strong><br>
+            <strong>Your Dipali 🥺</strong>
+            </p>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL SURPRISE -->
+
+    <section class="surprise-section" id="surprise">
+
+        <p class="eyebrow">One last little thing</p>
+
+        <h2 class="section-title">A Tiny Surprise 🎀</h2>
+
+        <p class="section-description">
+            Because this little universe needed one more surprise.
+        </p>
+
+        <div class="surprise-box">
+
+            <div class="surprise-icon">🎁</div>
+
+            <p>There's a little message waiting for you...</p>
+
+            <button id="surpriseBtn" class="primary-btn" type="button">
+                Unwrap Your Surprise 💗
+            </button>
+
+            <div class="surprise-message" id="surpriseMessage" hidden>
+
+                <div id="surpriseMessage">
+
+            <h2>One Last Thing For You... 💌</h2>
+
+            <p>
+            And finally, if you've reached this far, here's one last thing I want you to remember. This little website may have a few pictures, some words, cute decorations and a lot of effort put into its making, but the real reason behind it is much simpler: I wanted to do something that reminds you how appreciated you are. I wanted to make a little corner of the internet that belongs to our memories, our conversations and all those tiny moments that make our mini world ours. I hope you smiled while going through it, maybe laughed at a memory or two, and understood at least a little of what I sometimes struggle to express properly. Thank you for your efforts, your time, your patience and for being part of this little adventure. Here's to more memories, more silly conversations, more learning, more understanding and many more chapters in our tiny universe.
+            </p>
+
+        <h3>This website ends here, but our little collection of memories doesn't. ❤️</h3>
+
+</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Made with lots of thought and a little bit of magic ♡</p>
+
+        <p>End of this little universe ✨</p>
+
+    </footer>
+
+</body>
+</html>

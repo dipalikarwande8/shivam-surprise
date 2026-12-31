@@ -1,0 +1,716 @@
+
+/* =====================================
+   1. GENERAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fff8fb;
+    color: #665368;
+    overflow-x: hidden;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =====================================
+   2. NAVIGATION
+===================================== */
+
+.navbar {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 246, 250, 0.96);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    box-shadow: 0 3px 15px rgba(150, 100, 130, 0.06);
+}
+
+.logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 19px;
+    color: #c36f96;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #755d76;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d477a0;
+}
+
+
+/* =====================================
+   3. FLOATING STICKERS
+===================================== */
+
+.floating-sticker {
+    position: fixed;
+    z-index: 3;
+    pointer-events: none;
+    font-size: 25px;
+    animation: floating 4s ease-in-out infinite;
+}
+
+.sticker-one {
+    top: 22%;
+    left: 3%;
+}
+
+.sticker-two {
+    top: 48%;
+    right: 3%;
+    animation-delay: 1s;
+}
+
+.sticker-three {
+    bottom: 20%;
+    left: 4%;
+    animation-delay: 2s;
+}
+
+.sticker-four {
+    top: 13%;
+    right: 18%;
+    animation-delay: 1.5s;
+}
+
+.sticker-five {
+    bottom: 12%;
+    right: 5%;
+    animation-delay: 0.5s;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-14px) rotate(5deg);
+    }
+}
+
+
+/* =====================================
+   4. COMMON BUTTON
+===================================== */
+
+.primary-btn {
+    display: inline-block;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 28px;
+    background: #ce7fa2;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 6px 15px rgba(190, 110, 150, 0.15);
+}
+
+.primary-btn:hover {
+    background: #b9638c;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(190, 110, 150, 0.25);
+}
+
+.primary-btn:focus-visible,
+.nav-links a:focus-visible,
+.letter-close:focus-visible,
+.photo-close:focus-visible {
+    outline: 3px solid #9b6fc0;
+    outline-offset: 4px;
+}
+
+
+/* =====================================
+   5. COMMON SECTION TEXT
+===================================== */
+
+.eyebrow {
+    color: #c47d9c;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    margin-bottom: 17px;
+}
+
+.section-title {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(27px, 4vw, 36px);
+    color: #bd7195;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #8b778b;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+
+/* =====================================
+   6. HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 85vh;
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #ffe5ef,
+        #f3eaff,
+        #e8f3ff
+    );
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(48px, 8vw, 78px);
+    color: #c36e96;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #e89abd;
+}
+
+.hero h2 {
+    font-size: clamp(18px, 3vw, 25px);
+    font-weight: 500;
+    margin-bottom: 18px;
+    color: #725b78;
+}
+
+.hero-description {
+    max-width: 500px;
+    margin: 0 auto 30px;
+    color: #806e83;
+    line-height: 1.9;
+}
+
+.hero-emojis {
+    font-size: 27px;
+    margin-top: 40px;
+}
+
+
+/* =====================================
+   7. MEMORIES GALLERY
+===================================== */
+
+.memories-section {
+    padding: 95px 8%;
+    text-align: center;
+    background: #fff9fc;
+}
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+    max-width: 1050px;
+    margin: 45px auto 0;
+}
+
+.photo-card {
+    padding: 12px 12px 18px;
+    background: #fff;
+    border-radius: 7px;
+    box-shadow: 0 6px 20px rgba(150, 100, 130, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-card:nth-child(odd) {
+    transform: rotate(-1.5deg);
+}
+
+.photo-card:nth-child(even) {
+    transform: rotate(1.5deg);
+}
+
+.photo-card:hover {
+    transform: translateY(-8px) rotate(0);
+    box-shadow: 0 12px 28px rgba(150, 100, 130, 0.2);
+}
+
+.photo-card {
+    width: 100%;
+    padding: 12px 12px 18px;
+    background: #fff;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.photo-card img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    object-position: center;
+    background: #fff7fa;
+    border-radius: 5px;
+    cursor: zoom-in;
+}
+
+
+/* =====================================
+   8. EXPANDED PHOTO VIEWER
+===================================== */
+
+.photo-viewer {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(30, 20, 35, 0.92);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.photo-viewer.active {
+    display: flex;
+}
+
+.photo-viewer img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border: 7px solid white;
+    border-radius: 6px;
+}
+
+.photo-close {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 42px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   9. LETTER INTRODUCTION SECTION
+===================================== */
+
+.letter-section {
+    padding: 95px 20px;
+    text-align: center;
+    background: #fff0f5;
+}
+
+.letter-card {
+    max-width: 460px;
+    margin: 40px auto 0;
+    padding: 40px 30px;
+    border: 1px solid #f1d6e3;
+    border-radius: 18px;
+    background: #fffafd;
+    box-shadow: 0 10px 30px rgba(160, 100, 130, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.letter-card:hover {
+    transform: translateY(-5px);
+}
+
+.letter-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+    animation: letterFloat 3s ease-in-out infinite;
+}
+
+@keyframes letterFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.letter-card h3 {
+    font-family: 'Pacifico', cursive;
+    font-size: 24px;
+    color: #bf7296;
+    margin-bottom: 15px;
+}
+
+.letter-card p {
+    line-height: 1.8;
+    font-size: 14px;
+    margin-bottom: 25px;
+    color: #837187;
+}
+
+.letter-hint {
+    display: block;
+    margin-top: 18px;
+    color: #a58b9f;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   10. FULL SCREEN LETTER OVERLAY
+===================================== */
+
+.letter-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    overflow-y: auto;
+    padding: 35px 15px;
+    background: rgba(42, 30, 48, 0.78);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.letter-overlay.active {
+    display: flex;
+}
+
+.letter-page {
+    position: relative;
+    width: 100%;
+    max-width: 760px;
+    min-height: 650px;
+    margin: auto;
+    padding: 65px 75px;
+    background: #fffaf7;
+    border: 1px solid #efdce2;
+    border-radius: 10px;
+    box-shadow: 0 20px 60px rgba(20, 10, 30, 0.25);
+    animation: letterAppear 0.45s ease;
+}
+
+@keyframes letterAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.letter-close {
+    position: absolute;
+    top: 12px;
+    right: 22px;
+    border: none;
+    background: transparent;
+    color: #b77c99;
+    font-size: 38px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.letter-close:hover {
+    transform: rotate(90deg);
+}
+
+.letter-decoration {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.letter-label {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    font-size: 11px;
+    color: #bd819d;
+    margin-bottom: 25px;
+}
+
+.letter-page h2 {
+    font-family: 'Pacifico', cursive;
+    color: #bc7293;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.long-letter {
+    color: #6e5a68;
+    font-size: 15px;
+    line-height: 2.1;
+    text-align: left;
+}
+
+.long-letter p {
+    margin-bottom: 22px;
+}
+
+.letter-signature {
+    font-family: 'Pacifico', cursive;
+    color: #bc7293;
+    font-size: 19px;
+    margin-top: 35px;
+}
+
+.letter-footer {
+    text-align: center;
+    border-top: 1px dashed #e5bfd0;
+    padding-top: 20px;
+    margin-top: 45px;
+    color: #b1849b;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   11. APOLOGY SECTION
+===================================== */
+
+.apology-section {
+    padding: 95px 20px;
+    text-align: center;
+    background: #fff9fc;
+}
+
+.apology-card {
+    max-width: 680px;
+    margin: 35px auto 0;
+    padding: 38px;
+    text-align: left;
+    line-height: 2;
+    background: #f7edff;
+    border: 1px solid #e9d9f2;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(140, 100, 160, 0.07);
+}
+
+.apology-card p {
+    margin-bottom: 17px;
+}
+
+.apology-ending {
+    color: #b66d95;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   12. FINAL SURPRISE
+===================================== */
+
+.surprise-section {
+    padding: 95px 20px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #ffeaf2,
+        #f2eaff,
+        #eaf3ff
+    );
+}
+
+.surprise-box {
+    max-width: 480px;
+    margin: 35px auto 0;
+    padding: 40px 30px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid #f0d9e7;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(160, 100, 130, 0.12);
+}
+
+.surprise-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+    animation: letterFloat 3s ease-in-out infinite;
+}
+
+.surprise-box > p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.surprise-message {
+    margin-top: 25px;
+    padding: 25px;
+    background: #fff3f8;
+    border-radius: 14px;
+    line-height: 1.9;
+    animation: letterAppear 0.4s ease;
+}
+
+.surprise-message h3 {
+    font-family: 'Pacifico', cursive;
+    font-size: 25px;
+    color: #bc7293;
+    margin-bottom: 12px;
+}
+
+.surprise-message p {
+    margin-bottom: 12px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* =====================================
+   13. FOOTER
+===================================== */
+
+footer {
+    padding: 30px 20px;
+    text-align: center;
+    background: #f7dfe9;
+    color: #89677c;
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* =====================================
+   14. TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 750px) {
+
+    .navbar {
+        padding: 17px 5%;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 17px;
+    }
+
+    .photo-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .photo-card img {
+        height: 190px;
+    }
+
+    .letter-page {
+        padding: 60px 35px;
+    }
+
+    .apology-card {
+        padding: 27px;
+    }
+
+}
+
+
+/* =====================================
+   15. MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 450px) {
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .photo-gallery {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+    }
+
+    .photo-card img {
+        height: 230px;
+    }
+
+    .letter-page {
+        padding: 55px 23px;
+    }
+
+    .letter-page h2 {
+        font-size: 29px;
+    }
+
+    .long-letter {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .letter-card {
+        padding: 30px 20px;
+    }
+
+    .floating-sticker {
+        font-size: 19px;
+    }
+
+}
+
+
+/* =====================================
+   16. REDUCED MOTION ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
